@@ -2,21 +2,21 @@
 class NupickCli < Formula
   desc "Nupick's coding agent in your terminal: local or cloud models, privacy-first"
   homepage "https://nupick.ai"
-  version "0.22.0"
+  version "0.22.1"
 
   on_macos do
     depends_on arch: :arm64
     on_arm do
-      url "https://downloads.nupick.ai/cli/0.22.0/nupick-cli-0.22.0-macos-arm64.tar.gz"
-      sha256 "0b2fb9eecb07bf272ed25d77db9efe4130aa7f39a29ca218d0d20e7deffa1eb1"
+      url "https://downloads.nupick.ai/cli/0.22.1/nupick-cli-0.22.1-macos-arm64.tar.gz"
+      sha256 "7199b984540d2bf3c26a724fada9fbb6c6fbf2e15b959bf783e67973ba1a294b"
     end
   end
 
   on_linux do
     depends_on arch: :x86_64
     on_intel do
-      url "https://downloads.nupick.ai/cli/0.22.0/nupick-cli-0.22.0-linux-x64.tar.gz"
-      sha256 "df7852e1a3662d0447c2e19264ef1f8fc1218646c5e6bcfd38390a76cf021d57"
+      url "https://downloads.nupick.ai/cli/0.22.1/nupick-cli-0.22.1-linux-x64.tar.gz"
+      sha256 "56039c651aa9fac9b39adaaa4b4b7f7197d2ea2cc1d69752ad467f192db655a4"
     end
   end
 
